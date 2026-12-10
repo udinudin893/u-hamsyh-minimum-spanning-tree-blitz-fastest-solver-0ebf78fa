@@ -99,3 +99,8 @@ fallback plus `env -i` clean-environment runs were verified.
 
 All comfortably inside the 1.05–1.28 s per-test cap even on this slower
 shared-CPU VM under Python 3.12 (grader runs 3.13).
+
+Parent verification (11 Dec 2026): all 7 kit public examples (ex1–ex6 and
+the p1 practice test) reproduce their reference outputs exactly under
+`env -i /usr/bin/python3 main.py`, including the >2^63 answer in ex5 and
+the practice answer 16852277187083699135348.
